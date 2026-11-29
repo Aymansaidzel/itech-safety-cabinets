@@ -18,3 +18,5 @@ The site then lives at `https://<username>.github.io/<repo>/`.
 Open a page on GitHub, press the pencil, edit, commit. Every translatable line carries `data-ar="…"` and `data-en="…"`; change both to keep the languages in sync.
 
 If the repository is renamed or moved to a custom domain, update the absolute URLs in the `<head>` of both pages (`canonical`, `hreflang`, `og:*`, JSON-LD), plus `robots.txt`, `sitemap.xml` and `llms.txt`.
+
+<!-- pages rebuild 2026-11-29 -->
